@@ -1,0 +1,1 @@
+An Autism Prediction Web Application built using Machine Learning algorithms such as KNN and Random Forest Classifiers. The system analyzes user-provided data to predict the likelihood of autism in children. The project also includes basic HTML pages for an easy-to-use frontend interface.
