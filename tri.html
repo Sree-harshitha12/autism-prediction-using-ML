@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autism Prediction</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://www.parents.com/thmb/iH9zUZi7BcrQIc_XdBNbAIhM56I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1377530534-2000-fc355c43782b496c947c182d17b8b5db.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2E8B57; /* Sea Green */
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .section {
+            background-color: rgba(255, 255, 255, 0.8); /* White with transparency */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            color: #4682B4; /* Steel Blue */
+            margin-bottom: 20px;
+        }
+        .section p {
+            color: #555; /* Dark Gray */
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .form-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        .form-table th {
+            background-color: #4682B4; /* Steel Blue */
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        .form-table td {
+            padding: 10px;
+        }
+        select, input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #2E8B57; /* Sea Green */
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #228B22; /* Forest Green */
+        }
+        .instructions {
+            background-color: rgba(255, 255, 255, 0.8); /* White with transparency */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            margin-top: 30px;
+        }
+        .instructions h2 {
+            color: #4682B4; /* Steel Blue */
+            margin-bottom: 20px;
+        }
+        .instructions ul {
+            margin-left: 20px;
+        }
+        .instructions li {
+            color: #555; /* Dark Gray */
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AUTISM PREDICTION USING MACHINE LEARNING</h1>
+        <form action="/predict" method="post">
+        <div class="section">
+            <h2>Check Your Health Condition</h2>
+            
+                <table class="form-table">
+                    <tr>
+                        <th>Factor</th>
+                        <th>Rating</th>
+                    </tr>
+                    <tr>
+                        <td>Does your child look at you when you call his/hername</td>
+                        <td>
+                        <select name="A1">
+                            <option value="0">Always,Usually</option>
+                            <option value="1">Sometimes,Rarely , never</option>
+                            
+                        </select></td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Is it for you to get eye contact with your child</td>
+                        <td>
+                        <select name="A2">
+                            <option value="0">Always,Usually</option>
+                            <option value="1">Sometimes,Rarely , never</option>
+                            
+                        </select></td>
+                    </tr>
+                        <tr>
+                            <td>Does your child point to indicate thats/he wants something</td>
+                            <td>
+                            <select name="A3">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Does your child point to share interest with you</td>
+                            <td>
+                            <select name="A4">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Does your child pretend like care for dolls,talk on a toy phone</td>
+                            <td>
+                            <select name="A5">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Does your child follow where youre looking</td>
+                            <td>
+                            <select name="A6">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>If you or someone else in the family is visibly upset,does your child show signs of wanting to comfort them</td>
+                            <td>   
+                            <select name="A7">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Would your is getting trouble to speak</td>
+                            <td>
+                            <select name="A8">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Does your child use simple gestures</td>
+                            <td>
+                            <select name="A9">
+                                <option value="0">Always,Usually</option>
+                                <option value="1">Sometimes,Rarely , never</option>
+                                
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Does your child stare at nothing with no apparent purpose</td>
+                            <td>
+                          <select name="A10">
+                                <option value="0">Rarely ,Never</option>
+                                <option value="1">Always,Usually,Sometimes</option>
+                                
+                            </select></td>
+                        </tr>
+                    <tr>
+                        <td>Age_Months</td>
+                        <td>
+                            <input type="text" name="Age_Months" size="10">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Qchat_10_Score</td>
+                        <td>
+                            <input type="text" name="Qchat_10_Score" size="10">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Gender</td><td>
+                        <select name="Gender">
+                            <option value="0">Boy</option>
+                            <option value="1">Girl</option>
+                            
+                        </select>
+                    </td>
+                    </tr>
+                    <tr>
+                        <td>Ethnicity</td>
+                        <td>
+                            <select name="Ethnicity">
+                                <option value="0">Asian</option>
+                                <option value="1">white Europeaan</option>
+                                <option value="2">Hispanic</option>
+                                <option value="3">Black</option>
+                                <option value="4">Middle estern</option>
+                                <option value="5">South Asian</option>
+                                <option value="6">Latino</option>
+                                <option value="7">mixed</option>
+                                <option value="8">Pacifica</option>
+                                <option value="9">Other</option>
+
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Jaundice</td>
+                        <td>
+                            <select name="Jaundice">
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                                
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Family_member_with_ASD</td>
+                        <td>
+                            <select name="Family_member_with_ASD">
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                                
+                            </select>
+                        </td>
+                    </tr>
+                <tr>
+                    <td>Who_completed_the_test</td>
+                    <td>
+                        <select name="Who_completed_the_test">
+                            <option value="0">Family Member</option>
+                            <option value="1">Health Care Assistent</option>
+                            <option value="2">self</option>
+                            <option value="3">Other</option>
+                            
+                        </select>
+                    </td>
+                </tr>
+                </table>
+                <button type="submit">predict</button>
+            </form>
+        </div>
+
+</body>
+</html>

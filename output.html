@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Result</title>
+    <style>
+        h2 {
+            text-align: center;
+            font-size: 50px;
+            font-style: initial;
+            color: darkred;
+        }
+
+        .results {
+            text-align: center;
+        }
+
+        #one {
+            color: red;
+            font-size: 25px;
+        }
+
+        #two {
+            color: green;
+            font-size: 25px;
+        }
+
+        body {
+            background-image: url('https://assets2.cbsnewsstatic.com/hub/i/r/2012/08/22/13911b32-a738-11e2-a3f0-029118418759/thumbnail/1200x630/33726b1e1baf18e0ae46984ef831b434/en_0822_axelrod.jpg?v=28e996fb04f1867b9e0abe6d7ce5112f');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh; /* Set the height to cover the entire viewport */
+            margin: 0; /* Remove default margin to ensure full coverage */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <form method="post">
+            <h2 class='container-heading'><span class="heading_font">AUTISM PREDICTION</span></h2>
+
+            <br><br><br><br><br><br><br>
+
+            <!-- Result -->
+            <div class="results">
+                {% if prediction ==1 %}
+                <p id="one">There is High chance of Autism Disorder!! Please consult doctor soon!!</p>
+                {% else %}
+                <p id="two">No Autism Detected!! You are Fit and Healthy </p>
+                {% endif %}
+            </div>
+        </form>
+
+    </div>
+</body>
+
+</html>
